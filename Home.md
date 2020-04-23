@@ -1,3 +1,3 @@
 **Welcome to the Blender Dark Souls Importer wiki!**
-
-More coming soon--
+---
+* [[Dark Souls File Format Resources|Dark-Souls-File-Format-Resources]]
