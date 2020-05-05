@@ -1,6 +1,6 @@
 # Documentation for the `FlverExtractor` class.
 
-This basic documentation is meant to provide and overview of the `FlverExtractor` class.  The main functionality of the class is to allow for the exporting of .flver file data into a python class called a `Model`, which holds the mesh data stored within an .flver file.  The class also allows this mesh data to be written out to .obj files, which can be imported into most 3D software. 
+This basic documentation is meant to provide and overview of the `FlverExtractor` class.  The main functionality of the class is to allow for the exporting of .flver file data into a python class called a `Model`, which holds the mesh data stored within an .flver file.
 
 
 ## Table of Contents 
@@ -21,4 +21,8 @@ extractor = FlverExtractor()
 An .flver file can be associated with the file through use of the .load_file() method.  This method requires a string argument with the path and filename of the desired .flver file.
 ```
 extractor.load_file("D:\DS1_Data\m2110B0A10.flver")
+```
+A file must be loaded before FlverExtractor can output a model.  Once a file has been loaded, a model can be obtained from it via the extract_model() method, which takes no arguments.  _The model returned will be based on the most recent .flver file loaded into the extractor using the load_file() method._
+```
+ds_model = extractor.extract_model()
 ```
