@@ -5,7 +5,9 @@
 * https://sites.google.com/view/soulsmods/utilities
 * http://soulsmodding.wikidot.com/game-engine-file-formats
 Overview of the file organization.
+* https://sites.google.com/view/soulsmods/ Community with lots of info.
+
 # Tools
-* 010 Editor (Hex Editor/Analyzer)
+* [https://www.sweetscape.com/download/010editor](010 Hex Editor)
 * Dark Souls Templates for 010 Editor
 
